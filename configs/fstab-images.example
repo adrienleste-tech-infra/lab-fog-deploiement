@@ -1,0 +1,3 @@
+# Ligne ajoutée à /etc/fstab — montage du disque des images par UUID
+# nofail : le serveur démarre même si le disque est absent
+UUID=<uuid-du-disque-images> /images ext4 defaults,nofail 0 2

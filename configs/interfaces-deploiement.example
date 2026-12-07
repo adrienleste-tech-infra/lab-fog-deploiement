@@ -1,0 +1,4 @@
+# Ajout à /etc/network/interfaces — carte du réseau de déploiement en adresse fixe
+auto ens36
+iface ens36 inet static
+    address 10.10.10.1/24

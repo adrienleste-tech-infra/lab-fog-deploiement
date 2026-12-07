@@ -1,0 +1,10 @@
+# Ne jamais versionner : images, secrets, configurations générées par FOG
+*.img
+*.mbr
+/images/
+.fogsettings
+config.class.php
+*.pem
+*.key
+*.vmdk
+*.iso
